@@ -1,0 +1,7 @@
+PORTAFOLIO CARLOSRV
+
+- index.html: la pagina
+- media/: videos y portadas
+
+Sube TODO junto (index.html con la carpeta media al lado).
+Antes de publicar cambia lo de muestra: testimonios, boton de WhatsApp y la tarjeta "Reels" de Proyectos.
